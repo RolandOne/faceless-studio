@@ -1,29 +1,28 @@
 ---
 name: studio-produce
-description: Produce or resume a single faceless video or private pilot. Build a sourced script, voice sample, storyboard, original 2D images or rendered scenes, timed edit and reviewed master using the channel's own style and tools.
+description: Create or resume a private faceless Short, documentary, explainer or authorized interview edit. Plan original scripts, audition narration, select clips, time visuals and captions, mix audio and check a rendered master against its brief.
 ---
 
 # Episode production
 
-Use the selected channel's profile, style version and episode folder. A pilot can use the selected draft style. All work stays local. If a mature production chain exists, follow its own file contracts, resource limits and technical checks. Honor each channel’s style and cleanup rules independently. Use the medium the owner chose even when it is absent from the examples below.
+Read the selected channel's profile, style version and episode folder. A pilot may use a draft style. Honor the channel's existing pipeline, file contracts, resource limits and approval scope. Keep each channel, episode and revision separate. Use BUSY during generation and keep temporary files under scratch/. Preserve originals, decisions and masters outside scratch/. Leave other jobs alone.
 
-## Before spending render time
+## Pick only the steps the brief needs
 
-1. Pick one question and a payoff. Save facts.md with a credible source and scope for each material claim. Verify numbers, units and examples. Write script.txt as natural speech in the selected language. Put a visual hook in the first beat. Save three title options and a short description with credit and source links.
-2. For narrated formats, produce a short voice audition using the channel's permitted voice tool. Verify pronunciation, actual duration and word timings. Show the script, voice file and titles for approval. Record the decision and any limits. For silent formats, approve a timed visual beat sheet instead. An approved batch may cover this step. Avoid paid generation without explicit permission.
-3. Build shots.md from narration timings. For each beat specify start/end, spoken phrase, exact visual change, camera or illustration layers, asset origin and caption safe area. Keep a rights ledger. Use owned, permitted or original assets. Stop for incompatible licenses. Verify rights even when monetization is off.
+1. **Define the test.** In the episode notes list the audience question, visible opening, promised answer, constraints and how to check each one in the finished cut. Give each factual claim a source, scope and applicable date in facts.md. Confirm numbers, units and uncertainty. In a short explanation, let viewers make a prediction and show why the answer follows.
+2. **Choose the method.** Respect the approved medium and any supplied source. For an open choice, compare effort, rights, turnaround and cost using the same beat. Consult [production methods](references/methods.md) for documentary, interview clipping, illustrated scenes, motion graphics, 3D and hybrid work. Other methods are welcome. For each tool check availability, local processing, external data transfers, fees and the user's permissions. Never install a dependency, send private media to a service or use paid generation beyond the user's authority.
+3. **Prepare the decision.** Write natural speech in script.txt, or a timed visual plan for silent work. For interview edits show the proposed source ranges and context. Save three titles and a short description with credits and sources. For narration, render a playable audition using a permitted tool. For voice comparisons use the same passage at comparable loudness, including the hardest names, numbers and the payoff. Check the audio and record actual duration, pronunciation issues and take settings. A transcript comparison helps find omissions. It cannot settle pronunciation or performance.
+4. **Confirm the selection.** Show the script or cut list, titles and audition or silent plan. Record the actual decision, scope, version, chosen file and evidence in the episode notes. Wait before full production unless already delegated. Reuse valid approvals. If blocked on one excerpt, keep the original explanation viable and flag any change to the agreed premise.
 
-## Optional production techniques
+## Time the edit
 
-- **ChatGPT 2D** — Generate individual, consistent original illustrations from approved references. Keep backgrounds and subject layers when useful. Check character proportions, object continuity and frame order. Typeset precise words and numerical labels separately. Sequence the illustrations with narration, captions and intentional cuts. A Blender installation is unnecessary. The bundled compose.py makes a timed still-image edit.
-- **Motion graphics** — Use a suitable deterministic renderer for exact geometry or data. Verify values and geometry at keyframes. Add exact labels after laying out the graphics.
-- **3D** — Use Blender or Three.js where perspective or a mechanism matters. Prepare physically plausible geometry, lighting and movement. Test inexpensive previews and keyframes before a full pass. Use the shared queue. Record frame rate, resolution, seed and build commands. Use generated stills for concept references only.
-- **Hybrid** — Use original illustrations or textures with separately rendered motion. Match lighting and timing. Keep the mechanical or mathematical explanation accurate and independently editable.
+- Lock the chosen recording or visual clock. Align words to the actual performance and check first and last words, names and pauses. After trims or retakes, rebuild the affected timings and dependent shots, captions, effects and mix. Keep display text separate from phonetic spelling.
+- In shots.md specify each beat's time, phrase or visual cue, visible change, layers, asset origin, caption area and purpose. Keep an asset and rights ledger. Use only owned, original or permitted media. Resolve unclear rights before including material.
+- For precise timing use the optional [edit helper](references/edit.md). It compiles word or frame cues, checks local inputs and evidence fields, emits SRT and compares a rendered MP4 with the plan. Existing editors can consume the frame spans. For stills with an optional mixed track use the bundled compose.py. No specific renderer, narration, music, captions or aspect ratio is mandatory.
+- Test the opening, hardest transition and payoff before a full render. Mix dialogue, sound effects and music separately. Keep meaningful silence. Save rendering settings, dependencies, input versions, commands without secrets, actual elapsed time, cost and disk usage with the episode.
 
-## Edit, review and deliver
+## Review and deliver
 
-Use the selected editor, such as Remotion or FFmpeg, to composite, mix narration and effects, synchronize captions and verify the ending. For timed 2D cuts run `python3 "$TOOLS/compose.py" timeline.json master.mp4` with the companion tool directory. Use a distinct version folder for revisions. Keep transient frames under scratch/ and originals outside it.
+Use the [review checklist](references/methods.md#review-the-rendered-file) for independent technical, editorial and rights checks. Write review.md with timecoded evidence against each promise, unresolved issues and the exact master hash. Repair the failing stage and repeat affected checks. Never claim playback or visual review from metadata. Save revisions separately.
 
-Check a real decode, dimensions, duration, frame rate, audio tracks, loudness against the channel target, caption placement, blank frames, continuity and phone readability. Inspect keyframes and play the final cut. Review facts, licenses and style separately. Repair at the failing step, rerun checks and disclose remaining flaws. Never claim visual review from file metadata alone.
-
-Hand over the actual master, review.md, titles, credits, caption and thumbnail. Show a private preview. Wait for release approval for this exact version, date and destination. A style preference, completed render or automated quality score does not grant release permission.
+Show the private master, review, titles, credits, caption and thumbnail. Ask for the next decision within scope. Creative approval does not authorize spending, channel setup or publication. Only studio-release handles a separately authorized release for an exact cut, time and destination.

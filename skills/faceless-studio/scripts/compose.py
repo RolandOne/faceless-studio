@@ -30,7 +30,10 @@ def compose(spec, output):
     filters=[]
     frames=0
     for i,shot in enumerate(data["shots"]):
-        length=Decimal(str(shot["seconds"]))*fps
+        check("image" in shot and not shot.get("uses"),
+              "Stills only. Use a full editor for motion or additional shot assets.")
+        check(("frames" in shot) != ("seconds" in shot), "Choose either frames or seconds per shot")
+        length=Decimal(str(shot["frames"])) if "frames" in shot else Decimal(str(shot["seconds"]))*fps
         check(length.is_finite() and length>=1 and length==int(length),"Use whole frames for each duration")
         frames+=int(length)
         image=media(shot["image"])

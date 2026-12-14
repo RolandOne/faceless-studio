@@ -23,7 +23,8 @@ Create a unique version directory at DATA/CHANNEL/episodes/EPISODE. Put the mast
 - master.mp4 contains the final approved candidate.
 - review.md records the actual playback, fact, style, voice or silence, rights, export and disclosure checks. A nonempty file alone cannot establish review quality.
 - release.json contains destinations keyed by the platform names in profile.json. Each destination must contain account_id, title, caption and visibility as nonempty strings. Include actual per-platform disclosure, audience, category, credits and monetization choices. The optional top-level cover field accepts cover.jpg or cover.png. All metadata is part of the approval.
-- Optional timeline.json for stills specifies owner-chosen numeric width, height and fps. shots is a list of objects with image (relative path) and seconds (duration in whole frames). An optional audio field points to a local mixed track. Run the following from the episode folder for a timed rough cut. Captions and extra animation are separate creative tasks.
+- Optional [edit.json](../../studio-produce/references/edit.md) drives scene timing, subtitle export and MP4 checks. Use [production methods](../../studio-produce/references/methods.md) for clip selection, asset evidence and the playback checklist. These checks do not change calendar or approval state.
+- Optional timeline.json for stills specifies owner-chosen numeric width, height and fps. shots is a list of objects with image (relative path) and exactly one duration field, frames (whole frames) or seconds (must produce whole frames). An optional audio field points to a local mixed track. Run the following from the episode folder for a timed rough cut. Captions and extra animation are separate creative tasks.
 
     python3 "$TOOLS/compose.py" timeline.json preview.mp4
 

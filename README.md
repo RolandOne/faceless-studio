@@ -49,6 +49,14 @@ flowchart TD
 | [studio-release](skills/studio-release/SKILL.md) | Brand setup, approval, account checks, scheduling and withdrawals |
 | [studio-review](skills/studio-review/SKILL.md) | Matched-age analytics, editorial feedback and authorized cleanup |
 
+## Making a Short
+
+Start with the brief, a script or a permitted local recording. The [production guide](skills/studio-produce/references/methods.md) covers clip selection, documentary sourcing, original illustrations, motion graphics, 3D, audio and playback review. Pick the sections that fit the channel.
+
+> Use $studio-produce to plan a private Short from my approved script. Compare two local narrator readings on the same passage. Pause for my choice, then time scenes and phrase captions to the chosen reading. Check the rendered video against the plan and show me the evidence.
+
+The optional [edit helper](skills/studio-produce/references/edit.md) converts word timestamps or frame cues to a timeline and SRT, checks local asset records and compares an MP4 with the expected timing and tracks. The timeline works with the bundled stills editor or as input to your own renderer. The helper works offline and does not approve or publish anything.
+
 ## Local data and tools
 
 Keep working files in a private directory outside this checkout. Only the reusable instructions, blank forms, code and tests belong in the repository. The [blank profile](skills/faceless-studio/assets/profile.json) and [style brief](skills/faceless-studio/assets/STYLE.md) belong to one channel after initialization. Each release decision is bound to its channel, master, metadata, style, destination accounts and time.

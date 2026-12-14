@@ -15,13 +15,15 @@ Act as the portfolio manager. Keep the user in charge of brand selection, spendi
 - Keep choices in the workspace's SLUG/profile.json and approved visual rules in SLUG/STYLE.md. Separate each style revision and approval. See [operating instructions](references/operations.md) for exact commands and file contracts.
 - The key for a creative job is channel + episode + version. Every video and post belongs to exactly one channel. Scope the files, metrics, credentials and external account to it. Share templates and rendering capacity, never approvals. Credentials stay in the signed-in app or the user's credential manager.
 
+For a guided launch, follow the owner’s requested order and milestones. Ask one discovery question at a time, skipping known answers. Cover goals, interests, audience, time, tools, budget, production capacity and monetization. Record each selection with the question, option text, version and scope so a later letter or “yes” can be resolved. Keep the channel name, brand kit, pilot, funding and release decisions distinct. Resume at the first open decision.
+
 ## Route work
 
 The following sibling skills are part of the same installation. Read the relevant SKILL.md directly if invocation by name is unavailable.
 
 1. [studio-research](../studio-research/SKILL.md) discovers real channels, links public evidence and proposes a repeatable content plan. Use it again for new topics or a style reset.
 2. [studio-design](../studio-design/SKILL.md) generates original visual pitches and tests one selected direction. Save the approved style before scaling. A creative preview does not authorize a public account.
-3. [studio-produce](../studio-produce/SKILL.md) owns a single pilot or episode. It can use ChatGPT illustrations, precise 2D motion, Blender, Three.js or a hybrid. Ask for a script and voice decision before full production unless already delegated for this batch.
+3. [studio-produce](../studio-produce/SKILL.md) owns a single pilot or episode. Route original explainers, documentaries, authorized clips and hybrid productions through its [production methods](../studio-produce/references/methods.md). Use its optional [edit helper](../studio-produce/references/edit.md) for word-timed scenes, subtitles and export checks. Ask for a script or excerpt decision and voice or silent plan before full production unless already delegated for this batch.
 4. [studio-release](../studio-release/SKILL.md) owns channel onboarding, calendar slots, packaging, exact-cut approval, posting, withdrawals and live checks. No network operations are performed by the CLI.
 5. [studio-review](../studio-review/SKILL.md) compares like-aged results, feeds next week's topics back to planning and clears eligible temporary media.
 
