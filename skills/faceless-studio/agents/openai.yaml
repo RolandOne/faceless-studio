@@ -1,0 +1,4 @@
+interface:
+  display_name: "Faceless Studio"
+  short_description: "Plan and run distinct video channels from one studio"
+  default_prompt: "Use $faceless-studio to start with my own channel brief, explore styles and plan a private pilot."
